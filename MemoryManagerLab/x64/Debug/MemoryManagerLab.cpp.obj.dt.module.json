@@ -1,0 +1,14 @@
+{
+    "version": 1,
+    "revision": 0,
+    "rules": [
+        {
+            "primary-output": "x64\\Debug\\MemoryManagerLab.obj",
+            "outputs": [
+                "x64\\Debug\\MemoryManagerLab.cpp.obj.dt.module.json",
+                "x64\\Debug\\MemoryManagerLab.cpp.obj.dt.d.json"
+            ],
+            "requires": []
+        }
+    ]
+}
